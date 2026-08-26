@@ -1,0 +1,4 @@
+region,cohort_size,diagnosed,diagnosis_rate_pct
+Rural,1569,548,34.9
+Suburban,2777,1507,54.3
+Urban,3654,2227,60.9

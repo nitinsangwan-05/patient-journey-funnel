@@ -1,0 +1,5 @@
+insurance_type,diagnosed_cohort,treated,treatment_initiation_rate_pct
+Uninsured,410,180,43.9
+Medicaid,646,478,74.0
+Medicare,1080,921,85.3
+Private,2146,1882,87.7

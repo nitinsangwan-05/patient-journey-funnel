@@ -1,0 +1,5 @@
+insurance_type,followup_cohort,adherent,adherence_rate_pct
+Uninsured,155,81,52.3
+Medicaid,417,303,72.7
+Medicare,782,643,82.2
+Private,1627,1380,84.8

@@ -1,0 +1,6 @@
+stage,patients_remaining,pct_of_initial_cohort,dropoff_from_prev_stage,dropoff_pct_from_prev_stage
+Screening,8000,100.0,,
+Diagnosis,4282,53.5,3718.0,46.5
+Treatment Initiation,3461,43.3,821.0,19.2
+Follow-up,2981,37.3,480.0,13.9
+Adherence,2407,30.1,574.0,19.3

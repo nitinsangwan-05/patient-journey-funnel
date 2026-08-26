@@ -1,0 +1,3 @@
+intervention,target_stage,segment,baseline_conversion_pct,target_conversion_pct,est_additional_adherent_patients
+Rural Screening Partnerships,Screening -> Diagnosis,Rural,34.9,44.6,85
+Co-Pay Support (Uninsured/Medicaid),Diagnosis -> Treatment Initiation,Uninsured + Medicaid,,,93
